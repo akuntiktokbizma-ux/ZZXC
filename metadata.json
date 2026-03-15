@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Absensi SMPN",
+  "description": "Sistem absensi siswa dan dashboard monitoring admin untuk sekolah.",
+  "requestFramePermissions": []
+}
